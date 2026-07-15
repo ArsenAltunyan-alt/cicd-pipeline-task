@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
-  <circle cx="120" cy="120" r="110" fill="#1d4ed8"/>
-  <circle cx="120" cy="120" r="78" fill="#ffffff"/>
-  <path d="M73 134c10 28 34 47 64 47 21 0 40-8 53-23l-24-22c-8 8-18 13-30 13-18 0-32-11-38-27h96v-31H98c6-16 20-27 38-27 12 0 22 5 30 13l24-22c-13-15-32-23-53-23-30 0-54 19-64 47H47v31h20c-1 4-1 8-1 12s0 8 1 12H47v31h26z" fill="#1d4ed8"/>
-  <text x="120" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">MAIN</text>
+  <rect x="14" y="14" width="212" height="212" rx="38" fill="#16a34a"/>
+  <circle cx="120" cy="107" r="63" fill="#ffffff"/>
+  <path d="M86 133V81h34c18 0 31 10 31 26s-13 26-31 26H86zm26-22h8c5 0 8-2 8-5s-3-5-8-5h-8v10z" fill="#16a34a"/>
+  <text x="120" y="207" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">DEV</text>
 </svg>
